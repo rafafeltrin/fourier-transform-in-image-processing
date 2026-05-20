@@ -1,0 +1,5 @@
+python3 src/main.py output/coins2_fourier.png coins2_fourier_his.png --task angular_histogram --display
+
+python3 src/main.py input/cameraman.pgm cameraman_fourier.png --task fourier_transform --display
+
+python3 src/main.py input/cameraman.png cameraman_fourier.png --task transformation --display
